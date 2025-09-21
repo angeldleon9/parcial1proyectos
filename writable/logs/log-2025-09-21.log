@@ -1,0 +1,59 @@
+CRITICAL - 2025-09-21 01:05:24 --> Error: Class "App\Models\IntegranteModel" not found
+[Method: GET, Route: integrantes]
+in APPPATH\Controllers\IntegrantesController.php on line 14.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\IntegrantesController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-21 01:05:53 --> ErrorException: Undefined variable $integrante
+[Method: GET, Route: integrantes]
+in APPPATH\Views\integrantes\index.php on line 22.
+ 1 APPPATH\Views\integrantes\index.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $integrante', 'C:\\xampp\\htdocs\\parcial1\\integrantes\\app\\Views\\integrantes\\index.php', 22)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\parcial1\\integrantes\\app\\Views\\integrantes\\index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('integrantes/index', [], true)
+ 5 APPPATH\Controllers\IntegrantesController.php(22): view('integrantes/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\IntegrantesController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\IntegrantesController))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-21 02:48:39 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/public/integrantes/edit.php"
+[Method: GET, Route: integrantes/edit/7]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/public/integrantes/edit.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('/public/integrantes/edit', [], true)
+ 3 APPPATH\Controllers\IntegrantesController.php(67): view('/public/integrantes/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\IntegrantesController->edit('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\IntegrantesController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-21 02:48:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "/public/integrantes/edit.php"
+[Method: GET, Route: integrantes/edit/7]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('/public/integrantes/edit.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('/public/integrantes/edit', [], true)
+ 3 APPPATH\Controllers\IntegrantesController.php(67): view('/public/integrantes/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\IntegrantesController->edit('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\IntegrantesController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-09-21 02:49:01 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "public/integrantes/edit.php"
+[Method: GET, Route: integrantes/edit/7]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('public/integrantes/edit.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('public/integrantes/edit', [], true)
+ 3 APPPATH\Controllers\IntegrantesController.php(67): view('public/integrantes/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\IntegrantesController->edit('7')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\IntegrantesController))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
